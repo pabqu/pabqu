@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @pabqu
 - 👀 I’m interested in data science, data architecture and BI
-- 🌱 I’m currently learning ways of linking platforms, building dat aarchitectures and such
+- 🌱 I’m currently learning ways of linking platforms, building data aarchitectures and such
 - 💞️ I’m looking to collaborate on whatever
 - 📫 How to reach me 
 
